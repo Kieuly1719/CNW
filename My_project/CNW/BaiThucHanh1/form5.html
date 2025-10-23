@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đổi chữ hoa</title>
+</head>
+<body>
+
+    <h3>Đổi chữ thường thành chữ hoa (form5.htm)</h3> [cite: 55]
+    <p>Khi bấm Tab hoặc click chuột ra ngoài, văn bản sẽ được đổi thành chữ hoa.</p> [cite: 59]
+    <input type="text" id="textInput" onblur="toUpperCase()"> [cite: 57]
+
+    <script>
+        function toUpperCase() {
+            // Lấy phần tử input
+            var inputElement = document.getElementById('textInput');
+            // Lấy giá trị hiện tại và chuyển thành chữ hoa
+            var upperCaseValue = inputElement.value.toUpperCase();
+            // Gán lại giá trị đã chuyển đổi cho ô input
+            inputElement.value = upperCaseValue;
+        }
+    </script>
+
+</body>
+</html>

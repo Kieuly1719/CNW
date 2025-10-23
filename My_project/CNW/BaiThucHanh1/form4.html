@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đổi màu nền</title>
+</head>
+<body>
+
+    <h3>Thay đổi màu nền trang web (form4.htm)</h3> 
+    <input type="text" id="colorInput" placeholder="Nhập tên màu (vd: pink, blue)"> [cite: 53]
+    <button onclick="changeBackgroundColor()">OK</button> [cite: 54]
+
+    <script>
+        function changeBackgroundColor() {
+            // Lấy giá trị từ ô nhập liệu
+            var color = document.getElementById('colorInput').value;
+            // Thay đổi màu nền của trang
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+</html>
